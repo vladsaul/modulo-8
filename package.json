@@ -1,0 +1,22 @@
+{
+  "name": "modulo-8-portafolio-noticias",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4",
+    "firebase": "^10.4.0",
+    "bootstrap": "^5.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.4.9",
+    "gh-pages": "^6.0.0"
+  }
+}
